@@ -1,0 +1,260 @@
+{
+ "set": "t5",
+ "part": 3,
+ "file": "set5-part3.mp3",
+ "seconds": 269.7,
+ "cast": {
+  "N": {
+   "voice": "p225",
+   "role": "Narrator",
+   "script_accent": "en-GB"
+  },
+  "D": {
+   "voice": "p335",
+   "role": "Dr Naidoo (tutor)",
+   "script_accent": "en-ZA"
+  },
+  "A": {
+   "voice": "p226",
+   "role": "Arjun",
+   "script_accent": "en-IN"
+  }
+ },
+ "timeline": [
+  {
+   "i": 0,
+   "spk": "N",
+   "voice": "p225",
+   "start": 0.5,
+   "end": 11.38
+  },
+  {
+   "i": 1,
+   "wait": 30,
+   "start": 11.38,
+   "end": 41.38
+  },
+  {
+   "i": 2,
+   "spk": "N",
+   "voice": "p225",
+   "start": 41.38,
+   "end": 44.88
+  },
+  {
+   "i": 3,
+   "spk": "D",
+   "voice": "p335",
+   "start": 45.33,
+   "end": 48.66
+  },
+  {
+   "i": 4,
+   "spk": "A",
+   "voice": "p226",
+   "start": 49.11,
+   "end": 52.45
+  },
+  {
+   "i": 5,
+   "spk": "D",
+   "voice": "p335",
+   "start": 52.9,
+   "end": 57.56
+  },
+  {
+   "i": 6,
+   "spk": "A",
+   "voice": "p226",
+   "start": 58.01,
+   "end": 68.07
+  },
+  {
+   "i": 7,
+   "spk": "D",
+   "voice": "p335",
+   "start": 68.52,
+   "end": 72.93
+  },
+  {
+   "i": 8,
+   "spk": "A",
+   "voice": "p226",
+   "start": 73.38,
+   "end": 82.99
+  },
+  {
+   "i": 9,
+   "spk": "D",
+   "voice": "p335",
+   "start": 83.44,
+   "end": 87.11
+  },
+  {
+   "i": 10,
+   "spk": "A",
+   "voice": "p226",
+   "start": 87.56,
+   "end": 96.39
+  },
+  {
+   "i": 11,
+   "spk": "D",
+   "voice": "p335",
+   "start": 96.84,
+   "end": 102.48
+  },
+  {
+   "i": 12,
+   "spk": "A",
+   "voice": "p226",
+   "start": 102.93,
+   "end": 110.77
+  },
+  {
+   "i": 13,
+   "spk": "D",
+   "voice": "p335",
+   "start": 111.22,
+   "end": 117.3
+  },
+  {
+   "i": 14,
+   "spk": "A",
+   "voice": "p226",
+   "start": 117.75,
+   "end": 122.79
+  },
+  {
+   "i": 15,
+   "spk": "D",
+   "voice": "p335",
+   "start": 123.24,
+   "end": 129.9
+  },
+  {
+   "i": 16,
+   "spk": "A",
+   "voice": "p226",
+   "start": 130.35,
+   "end": 131.66
+  },
+  {
+   "i": 17,
+   "spk": "N",
+   "voice": "p225",
+   "start": 132.11,
+   "end": 137.25
+  },
+  {
+   "i": 18,
+   "wait": 30,
+   "start": 137.25,
+   "end": 167.25
+  },
+  {
+   "i": 19,
+   "spk": "N",
+   "voice": "p225",
+   "start": 167.25,
+   "end": 170.04
+  },
+  {
+   "i": 20,
+   "spk": "D",
+   "voice": "p335",
+   "start": 170.49,
+   "end": 175.55
+  },
+  {
+   "i": 21,
+   "spk": "A",
+   "voice": "p226",
+   "start": 176.0,
+   "end": 178.89
+  },
+  {
+   "i": 22,
+   "spk": "D",
+   "voice": "p335",
+   "start": 179.34,
+   "end": 185.71
+  },
+  {
+   "i": 23,
+   "spk": "A",
+   "voice": "p226",
+   "start": 186.16,
+   "end": 188.94
+  },
+  {
+   "i": 24,
+   "spk": "D",
+   "voice": "p335",
+   "start": 189.39,
+   "end": 198.33
+  },
+  {
+   "i": 25,
+   "spk": "A",
+   "voice": "p226",
+   "start": 198.78,
+   "end": 202.29
+  },
+  {
+   "i": 26,
+   "spk": "D",
+   "voice": "p335",
+   "start": 202.74,
+   "end": 209.41
+  },
+  {
+   "i": 27,
+   "spk": "A",
+   "voice": "p226",
+   "start": 209.86,
+   "end": 212.53
+  },
+  {
+   "i": 28,
+   "spk": "D",
+   "voice": "p335",
+   "start": 212.98,
+   "end": 220.4
+  },
+  {
+   "i": 29,
+   "spk": "A",
+   "voice": "p226",
+   "start": 220.85,
+   "end": 224.51
+  },
+  {
+   "i": 30,
+   "spk": "D",
+   "voice": "p335",
+   "start": 224.96,
+   "end": 230.62
+  },
+  {
+   "i": 31,
+   "spk": "A",
+   "voice": "p226",
+   "start": 231.07,
+   "end": 234.18
+  },
+  {
+   "i": 32,
+   "spk": "N",
+   "voice": "p225",
+   "start": 234.63,
+   "end": 238.66
+  },
+  {
+   "i": 33,
+   "wait": 30,
+   "start": 238.66,
+   "end": 268.66
+  }
+ ]
+}

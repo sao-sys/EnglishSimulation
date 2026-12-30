@@ -1,0 +1,110 @@
+{
+ "set": "t6",
+ "part": 4,
+ "file": "set6-part4.mp3",
+ "seconds": 196.9,
+ "cast": {
+  "N": {
+   "voice": "p225",
+   "role": "Narrator",
+   "script_accent": "en-GB"
+  },
+  "L": {
+   "voice": "p335",
+   "role": "Lecturer",
+   "script_accent": "en-CA"
+  }
+ },
+ "timeline": [
+  {
+   "i": 0,
+   "spk": "N",
+   "voice": "p225",
+   "start": 0.5,
+   "end": 8.02
+  },
+  {
+   "i": 1,
+   "wait": 45,
+   "start": 8.02,
+   "end": 53.02
+  },
+  {
+   "i": 2,
+   "spk": "N",
+   "voice": "p225",
+   "start": 53.02,
+   "end": 56.22
+  },
+  {
+   "i": 3,
+   "spk": "L",
+   "voice": "p335",
+   "start": 56.67,
+   "end": 67.76
+  },
+  {
+   "i": 4,
+   "spk": "L",
+   "voice": "p335",
+   "start": 68.06,
+   "end": 80.61
+  },
+  {
+   "i": 5,
+   "spk": "L",
+   "voice": "p335",
+   "start": 80.91,
+   "end": 100.43
+  },
+  {
+   "i": 6,
+   "spk": "L",
+   "voice": "p335",
+   "start": 100.73,
+   "end": 124.94
+  },
+  {
+   "i": 7,
+   "spk": "L",
+   "voice": "p335",
+   "start": 125.24,
+   "end": 138.25
+  },
+  {
+   "i": 8,
+   "spk": "L",
+   "voice": "p335",
+   "start": 138.55,
+   "end": 158.89
+  },
+  {
+   "i": 9,
+   "spk": "L",
+   "voice": "p335",
+   "start": 159.19,
+   "end": 169.61
+  },
+  {
+   "i": 10,
+   "spk": "L",
+   "voice": "p335",
+   "start": 169.91,
+   "end": 187.24
+  },
+  {
+   "i": 11,
+   "spk": "L",
+   "voice": "p335",
+   "start": 187.54,
+   "end": 191.11
+  },
+  {
+   "i": 12,
+   "spk": "N",
+   "voice": "p225",
+   "start": 191.56,
+   "end": 195.87
+  }
+ ]
+}

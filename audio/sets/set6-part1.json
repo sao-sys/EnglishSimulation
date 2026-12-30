@@ -1,0 +1,232 @@
+{
+ "set": "t6",
+ "part": 1,
+ "file": "set6-part1.mp3",
+ "seconds": 229.3,
+ "cast": {
+  "N": {
+   "voice": "p225",
+   "role": "Narrator",
+   "script_accent": "en-GB"
+  },
+  "K": {
+   "voice": "p335",
+   "role": "Karen (club secretary)",
+   "script_accent": "en-AU"
+  },
+  "J": {
+   "voice": "p226",
+   "role": "James",
+   "script_accent": "en-US"
+  }
+ },
+ "timeline": [
+  {
+   "i": 0,
+   "spk": "N",
+   "voice": "p225",
+   "start": 0.5,
+   "end": 9.64
+  },
+  {
+   "i": 1,
+   "wait": 30,
+   "start": 9.64,
+   "end": 39.64
+  },
+  {
+   "i": 2,
+   "spk": "N",
+   "voice": "p225",
+   "start": 39.64,
+   "end": 42.39
+  },
+  {
+   "i": 3,
+   "spk": "K",
+   "voice": "p335",
+   "start": 42.84,
+   "end": 45.89
+  },
+  {
+   "i": 4,
+   "spk": "J",
+   "voice": "p226",
+   "start": 46.34,
+   "end": 52.27
+  },
+  {
+   "i": 5,
+   "spk": "K",
+   "voice": "p335",
+   "start": 52.72,
+   "end": 57.54
+  },
+  {
+   "i": 6,
+   "spk": "J",
+   "voice": "p226",
+   "start": 57.99,
+   "end": 60.23
+  },
+  {
+   "i": 7,
+   "spk": "K",
+   "voice": "p335",
+   "start": 60.68,
+   "end": 67.31
+  },
+  {
+   "i": 8,
+   "spk": "J",
+   "voice": "p226",
+   "start": 67.76,
+   "end": 71.06
+  },
+  {
+   "i": 9,
+   "spk": "K",
+   "voice": "p335",
+   "start": 71.51,
+   "end": 77.64
+  },
+  {
+   "i": 10,
+   "spk": "J",
+   "voice": "p226",
+   "start": 78.09,
+   "end": 80.24
+  },
+  {
+   "i": 11,
+   "spk": "K",
+   "voice": "p335",
+   "start": 80.69,
+   "end": 89.54
+  },
+  {
+   "i": 12,
+   "spk": "J",
+   "voice": "p226",
+   "start": 89.99,
+   "end": 91.08
+  },
+  {
+   "i": 13,
+   "spk": "K",
+   "voice": "p335",
+   "start": 91.53,
+   "end": 93.04
+  },
+  {
+   "i": 14,
+   "spk": "J",
+   "voice": "p226",
+   "start": 93.49,
+   "end": 95.3
+  },
+  {
+   "i": 15,
+   "spk": "K",
+   "voice": "p335",
+   "start": 95.75,
+   "end": 98.83
+  },
+  {
+   "i": 16,
+   "spk": "K",
+   "voice": "p335",
+   "start": 99.13,
+   "end": 106.71
+  },
+  {
+   "i": 17,
+   "spk": "N",
+   "voice": "p225",
+   "start": 107.16,
+   "end": 111.88
+  },
+  {
+   "i": 18,
+   "wait": 30,
+   "start": 111.88,
+   "end": 141.88
+  },
+  {
+   "i": 19,
+   "spk": "N",
+   "voice": "p225",
+   "start": 141.88,
+   "end": 144.16
+  },
+  {
+   "i": 20,
+   "spk": "J",
+   "voice": "p226",
+   "start": 144.61,
+   "end": 145.53
+  },
+  {
+   "i": 21,
+   "spk": "K",
+   "voice": "p335",
+   "start": 145.98,
+   "end": 160.14
+  },
+  {
+   "i": 22,
+   "spk": "J",
+   "voice": "p226",
+   "start": 160.59,
+   "end": 163.18
+  },
+  {
+   "i": 23,
+   "spk": "K",
+   "voice": "p335",
+   "start": 163.63,
+   "end": 178.41
+  },
+  {
+   "i": 24,
+   "spk": "J",
+   "voice": "p226",
+   "start": 178.86,
+   "end": 180.84
+  },
+  {
+   "i": 25,
+   "spk": "K",
+   "voice": "p335",
+   "start": 181.29,
+   "end": 186.99
+  },
+  {
+   "i": 26,
+   "spk": "J",
+   "voice": "p226",
+   "start": 187.44,
+   "end": 191.25
+  },
+  {
+   "i": 27,
+   "spk": "K",
+   "voice": "p335",
+   "start": 191.7,
+   "end": 193.91
+  },
+  {
+   "i": 28,
+   "spk": "N",
+   "voice": "p225",
+   "start": 194.36,
+   "end": 198.39
+  },
+  {
+   "i": 29,
+   "wait": 30,
+   "start": 198.39,
+   "end": 228.39
+  }
+ ]
+}

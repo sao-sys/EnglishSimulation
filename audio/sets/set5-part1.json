@@ -1,0 +1,316 @@
+{
+ "set": "t5",
+ "part": 1,
+ "file": "set5-part1.mp3",
+ "seconds": 274.5,
+ "cast": {
+  "N": {
+   "voice": "p225",
+   "role": "Narrator",
+   "script_accent": "en-GB"
+  },
+  "R": {
+   "voice": "p226",
+   "role": "Ryan (removal company)",
+   "script_accent": "en-CA"
+  },
+  "S": {
+   "voice": "p335",
+   "role": "Siobhan",
+   "script_accent": "en-IE"
+  }
+ },
+ "timeline": [
+  {
+   "i": 0,
+   "spk": "N",
+   "voice": "p225",
+   "start": 0.5,
+   "end": 8.14
+  },
+  {
+   "i": 1,
+   "wait": 30,
+   "start": 8.14,
+   "end": 38.14
+  },
+  {
+   "i": 2,
+   "spk": "N",
+   "voice": "p225",
+   "start": 38.14,
+   "end": 40.85
+  },
+  {
+   "i": 3,
+   "spk": "R",
+   "voice": "p226",
+   "start": 41.3,
+   "end": 45.33
+  },
+  {
+   "i": 4,
+   "spk": "S",
+   "voice": "p335",
+   "start": 45.78,
+   "end": 52.47
+  },
+  {
+   "i": 5,
+   "spk": "R",
+   "voice": "p226",
+   "start": 52.92,
+   "end": 56.65
+  },
+  {
+   "i": 6,
+   "spk": "S",
+   "voice": "p335",
+   "start": 57.1,
+   "end": 59.71
+  },
+  {
+   "i": 7,
+   "spk": "R",
+   "voice": "p226",
+   "start": 60.16,
+   "end": 64.02
+  },
+  {
+   "i": 8,
+   "spk": "S",
+   "voice": "p335",
+   "start": 64.47,
+   "end": 65.52
+  },
+  {
+   "i": 9,
+   "spk": "R",
+   "voice": "p226",
+   "start": 65.97,
+   "end": 67.54
+  },
+  {
+   "i": 10,
+   "spk": "S",
+   "voice": "p335",
+   "start": 67.99,
+   "end": 71.36
+  },
+  {
+   "i": 11,
+   "spk": "R",
+   "voice": "p226",
+   "start": 71.81,
+   "end": 74.05
+  },
+  {
+   "i": 12,
+   "spk": "S",
+   "voice": "p335",
+   "start": 74.5,
+   "end": 80.6
+  },
+  {
+   "i": 13,
+   "spk": "R",
+   "voice": "p226",
+   "start": 81.05,
+   "end": 83.7
+  },
+  {
+   "i": 14,
+   "spk": "S",
+   "voice": "p335",
+   "start": 84.15,
+   "end": 91.34
+  },
+  {
+   "i": 15,
+   "spk": "R",
+   "voice": "p226",
+   "start": 91.79,
+   "end": 95.88
+  },
+  {
+   "i": 16,
+   "spk": "S",
+   "voice": "p335",
+   "start": 96.33,
+   "end": 97.31
+  },
+  {
+   "i": 17,
+   "spk": "R",
+   "voice": "p226",
+   "start": 97.76,
+   "end": 99.54
+  },
+  {
+   "i": 18,
+   "spk": "S",
+   "voice": "p335",
+   "start": 99.99,
+   "end": 108.01
+  },
+  {
+   "i": 19,
+   "spk": "R",
+   "voice": "p226",
+   "start": 108.46,
+   "end": 112.68
+  },
+  {
+   "i": 20,
+   "spk": "S",
+   "voice": "p335",
+   "start": 113.13,
+   "end": 121.67
+  },
+  {
+   "i": 21,
+   "spk": "R",
+   "voice": "p226",
+   "start": 122.12,
+   "end": 125.94
+  },
+  {
+   "i": 22,
+   "spk": "N",
+   "voice": "p225",
+   "start": 126.39,
+   "end": 131.49
+  },
+  {
+   "i": 23,
+   "wait": 30,
+   "start": 131.49,
+   "end": 161.49
+  },
+  {
+   "i": 24,
+   "spk": "N",
+   "voice": "p225",
+   "start": 161.49,
+   "end": 163.87
+  },
+  {
+   "i": 25,
+   "spk": "R",
+   "voice": "p226",
+   "start": 164.32,
+   "end": 166.37
+  },
+  {
+   "i": 26,
+   "spk": "S",
+   "voice": "p335",
+   "start": 166.82,
+   "end": 177.43
+  },
+  {
+   "i": 27,
+   "spk": "R",
+   "voice": "p226",
+   "start": 177.88,
+   "end": 184.25
+  },
+  {
+   "i": 28,
+   "spk": "S",
+   "voice": "p335",
+   "start": 184.7,
+   "end": 190.1
+  },
+  {
+   "i": 29,
+   "spk": "R",
+   "voice": "p226",
+   "start": 190.55,
+   "end": 194.6
+  },
+  {
+   "i": 30,
+   "spk": "S",
+   "voice": "p335",
+   "start": 195.05,
+   "end": 199.83
+  },
+  {
+   "i": 31,
+   "spk": "R",
+   "voice": "p226",
+   "start": 200.28,
+   "end": 203.14
+  },
+  {
+   "i": 32,
+   "spk": "S",
+   "voice": "p335",
+   "start": 203.59,
+   "end": 205.77
+  },
+  {
+   "i": 33,
+   "spk": "R",
+   "voice": "p226",
+   "start": 206.22,
+   "end": 214.8
+  },
+  {
+   "i": 34,
+   "spk": "S",
+   "voice": "p335",
+   "start": 215.25,
+   "end": 217.89
+  },
+  {
+   "i": 35,
+   "spk": "R",
+   "voice": "p226",
+   "start": 218.34,
+   "end": 224.74
+  },
+  {
+   "i": 36,
+   "spk": "S",
+   "voice": "p335",
+   "start": 225.19,
+   "end": 228.18
+  },
+  {
+   "i": 37,
+   "spk": "R",
+   "voice": "p226",
+   "start": 228.63,
+   "end": 233.55
+  },
+  {
+   "i": 38,
+   "spk": "S",
+   "voice": "p335",
+   "start": 234.0,
+   "end": 236.15
+  },
+  {
+   "i": 39,
+   "spk": "R",
+   "voice": "p226",
+   "start": 236.6,
+   "end": 239.22
+  },
+  {
+   "i": 40,
+   "spk": "N",
+   "voice": "p225",
+   "start": 239.67,
+   "end": 243.56
+  },
+  {
+   "i": 41,
+   "wait": 30,
+   "start": 243.56,
+   "end": 273.56
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+[
+ {
+  "set": "t1",
+  "part": 1,
+  "file": "sets/set1-part1.mp3",
+  "seconds": 329.4,
+  "voices": {
+   "N": "p225",
+   "M": "p226",
+   "W": "p335"
+  }
+ },
+ {
+  "set": "t1",
+  "part": 2,
+  "file": "sets/set1-part2.mp3",
+  "seconds": 275.4,
+  "voices": {
+   "N": "p225",
+   "G": "p226"
+  }
+ },
+ {
+  "set": "t1",
+  "part": 3,
+  "file": "sets/set1-part3.mp3",
+  "seconds": 305.5,
+  "voices": {
+   "N": "p225",
+   "T": "p226",
+   "P": "p335"
+  }
+ },
+ {
+  "set": "t1",
+  "part": 4,
+  "file": "sets/set1-part4.mp3",
+  "seconds": 253.5,
+  "voices": {
+   "N": "p225",
+   "L": "p226"
+  }
+ },
+ {
+  "set": "t2",
+  "part": 1,
+  "file": "sets/set2-part1.mp3",
+  "seconds": 304.2,
+  "voices": {
+   "N": "p225",
+   "A": "p335",
+   "D": "p226"
+  }
+ },
+ {
+  "set": "t2",
+  "part": 2,
+  "file": "sets/set2-part2.mp3",
+  "seconds": 278.5,
+  "voices": {
+   "N": "p225",
+   "H": "p335"
+  }
+ },
+ {
+  "set": "t2",
+  "part": 3,
+  "file": "sets/set2-part3.mp3",
+  "seconds": 287.6,
+  "voices": {
+   "N": "p225",
+   "J": "p226",
+   "E": "p335"
+  }
+ },
+ {
+  "set": "t2",
+  "part": 4,
+  "file": "sets/set2-part4.mp3",
+  "seconds": 234.1,
+  "voices": {
+   "N": "p225",
+   "L": "p226"
+  }
+ },
+ {
+  "set": "t3",
+  "part": 1,
+  "file": "sets/set3-part1.mp3",
+  "seconds": 281.8,
+  "voices": {
+   "N": "p225",
+   "R": "p226",
+   "K": "p335"
+  }
+ },
+ {
+  "set": "t3",
+  "part": 2,
+  "file": "sets/set3-part2.mp3",
+  "seconds": 282.6,
+  "voices": {
+   "N": "p225",
+   "V": "p335"
+  }
+ },
+ {
+  "set": "t3",
+  "part": 3,
+  "file": "sets/set3-part3.mp3",
+  "seconds": 287.9,
+  "voices": {
+   "N": "p225",
+   "M": "p335",
+   "S": "p226"
+  }
+ },
+ {
+  "set": "t3",
+  "part": 4,
+  "file": "sets/set3-part4.mp3",
+  "seconds": 230.9,
+  "voices": {
+   "N": "p225",
+   "L": "p226"
+  }
+ },
+ {
+  "set": "t4",
+  "part": 1,
+  "file": "sets/set4-part1.mp3",
+  "seconds": 263.5,
+  "voices": {
+   "N": "p225",
+   "O": "p374",
+   "J": "p228"
+  }
+ },
+ {
+  "set": "t4",
+  "part": 2,
+  "file": "sets/set4-part2.mp3",
+  "seconds": 249.2,
+  "voices": {
+   "N": "p225",
+   "G": "p311"
+  }
+ },
+ {
+  "set": "t4",
+  "part": 3,
+  "file": "sets/set4-part3.mp3",
+  "seconds": 254.9,
+  "voices": {
+   "N": "p225",
+   "A": "p226",
+   "C": "p294"
+  }
+ },
+ {
+  "set": "t4",
+  "part": 4,
+  "file": "sets/set4-part4.mp3",
+  "seconds": 217.1,
+  "voices": {
+   "N": "p225",
+   "L": "p335"
+  }
+ },
+ {
+  "set": "t5",
+  "part": 1,
+  "file": "sets/set5-part1.mp3",
+  "seconds": 274.5,
+  "voices": {
+   "N": "p225",
+   "R": "p226",
+   "S": "p335"
+  }
+ },
+ {
+  "set": "t5",
+  "part": 2,
+  "file": "sets/set5-part2.mp3",
+  "seconds": 237.4,
+  "voices": {
+   "N": "p225",
+   "H": "p226"
+  }
+ },
+ {
+  "set": "t5",
+  "part": 3,
+  "file": "sets/set5-part3.mp3",
+  "seconds": 269.7,
+  "voices": {
+   "N": "p225",
+   "D": "p335",
+   "A": "p226"
+  }
+ },
+ {
+  "set": "t5",
+  "part": 4,
+  "file": "sets/set5-part4.mp3",
+  "seconds": 209.3,
+  "voices": {
+   "N": "p225",
+   "L": "p335"
+  }
+ },
+ {
+  "set": "t6",
+  "part": 1,
+  "file": "sets/set6-part1.mp3",
+  "seconds": 229.3,
+  "voices": {
+   "N": "p225",
+   "K": "p335",
+   "J": "p226"
+  }
+ },
+ {
+  "set": "t6",
+  "part": 2,
+  "file": "sets/set6-part2.mp3",
+  "seconds": 245.0,
+  "voices": {
+   "N": "p225",
+   "G": "p226"
+  }
+ },
+ {
+  "set": "t6",
+  "part": 3,
+  "file": "sets/set6-part3.mp3",
+  "seconds": 260.0,
+  "voices": {
+   "N": "p225",
+   "S": "p335",
+   "I": "p226"
+  }
+ },
+ {
+  "set": "t6",
+  "part": 4,
+  "file": "sets/set6-part4.mp3",
+  "seconds": 196.9,
+  "voices": {
+   "N": "p225",
+   "L": "p335"
+  }
+ },
+ {
+  "set": "t7",
+  "part": 1,
+  "file": "sets/set7-part1.mp3",
+  "seconds": 249.4,
+  "voices": {
+   "N": "p225",
+   "H": "p335",
+   "P": "p226"
+  }
+ },
+ {
+  "set": "t7",
+  "part": 2,
+  "file": "sets/set7-part2.mp3",
+  "seconds": 222.8,
+  "voices": {
+   "N": "p225",
+   "G": "p326"
+  }
+ },
+ {
+  "set": "t7",
+  "part": 3,
+  "file": "sets/set7-part3.mp3",
+  "seconds": 242.3,
+  "voices": {
+   "N": "p225",
+   "M": "p294",
+   "E": "p226"
+  }
+ },
+ {
+  "set": "t7",
+  "part": 4,
+  "file": "sets/set7-part4.mp3",
+  "seconds": 187.9,
+  "voices": {
+   "N": "p225",
+   "L": "p226"
+  }
+ },
+ {
+  "set": "t8",
+  "part": 1,
+  "file": "sets/set8-part1.mp3",
+  "seconds": 251.2,
+  "voices": {
+   "N": "p225",
+   "C": "p335",
+   "R": "p226"
+  }
+ },
+ {
+  "set": "t8",
+  "part": 2,
+  "file": "sets/set8-part2.mp3",
+  "seconds": 242.7,
+  "voices": {
+   "N": "p225",
+   "O": "p335"
+  }
+ },
+ {
+  "set": "t8",
+  "part": 3,
+  "file": "sets/set8-part3.mp3",
+  "seconds": 256.6,
+  "voices": {
+   "N": "p225",
+   "Z": "p335",
+   "V": "p226"
+  }
+ },
+ {
+  "set": "t8",
+  "part": 4,
+  "file": "sets/set8-part4.mp3",
+  "seconds": 185.3,
+  "voices": {
+   "N": "p225",
+   "L": "p226"
+  }
+ },
+ {
+  "set": "t9",
+  "part": 1,
+  "file": "sets/set9-part1.mp3",
+  "seconds": 228.8,
+  "voices": {
+   "N": "p225",
+   "M": "p226",
+   "H": "p335"
+  }
+ },
+ {
+  "set": "t9",
+  "part": 2,
+  "file": "sets/set9-part2.mp3",
+  "seconds": 235.0,
+  "voices": {
+   "N": "p225",
+   "A": "p335"
+  }
+ },
+ {
+  "set": "t9",
+  "part": 3,
+  "file": "sets/set9-part3.mp3",
+  "seconds": 255.8,
+  "voices": {
+   "N": "p225",
+   "B": "p335",
+   "D": "p226"
+  }
+ },
+ {
+  "set": "t9",
+  "part": 4,
+  "file": "sets/set9-part4.mp3",
+  "seconds": 198.6,
+  "voices": {
+   "N": "p225",
+   "L": "p226"
+  }
+ },
+ {
+  "set": "t10",
+  "part": 1,
+  "file": "sets/set10-part1.mp3",
+  "seconds": 250.1,
+  "voices": {
+   "N": "p225",
+   "C": "p228",
+   "T": "p326"
+  }
+ },
+ {
+  "set": "t10",
+  "part": 2,
+  "file": "sets/set10-part2.mp3",
+  "seconds": 235.0,
+  "voices": {
+   "N": "p225",
+   "P": "p226"
+  }
+ },
+ {
+  "set": "t10",
+  "part": 3,
+  "file": "sets/set10-part3.mp3",
+  "seconds": 236.0,
+  "voices": {
+   "N": "p225",
+   "K": "p374",
+   "R": "p294"
+  }
+ },
+ {
+  "set": "t10",
+  "part": 4,
+  "file": "sets/set10-part4.mp3",
+  "seconds": 188.3,
+  "voices": {
+   "N": "p225",
+   "L": "p294"
+  }
+ }
+]

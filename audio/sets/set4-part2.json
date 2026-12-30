@@ -1,0 +1,199 @@
+{
+ "set": "t4",
+ "part": 2,
+ "file": "set4-part2.mp3",
+ "seconds": 249.2,
+ "cast": {
+  "N": {
+   "voice": "p225",
+   "role": "Narrator",
+   "script_accent": "en-GB"
+  },
+  "G": {
+   "voice": "p311",
+   "role": "Greg (centre manager)",
+   "script_accent": "en-CA"
+  }
+ },
+ "timeline": [
+  {
+   "i": 0,
+   "spk": "N",
+   "voice": "p225",
+   "start": 0.5,
+   "end": 8.44
+  },
+  {
+   "i": 1,
+   "wait": 30,
+   "start": 8.44,
+   "end": 38.44
+  },
+  {
+   "i": 2,
+   "spk": "N",
+   "voice": "p225",
+   "start": 38.44,
+   "end": 41.41
+  },
+  {
+   "i": 3,
+   "spk": "G",
+   "voice": "p311",
+   "start": 41.86,
+   "end": 49.46
+  },
+  {
+   "i": 4,
+   "spk": "G",
+   "voice": "p311",
+   "start": 49.76,
+   "end": 58.13
+  },
+  {
+   "i": 5,
+   "spk": "G",
+   "voice": "p311",
+   "start": 58.43,
+   "end": 74.59
+  },
+  {
+   "i": 6,
+   "spk": "G",
+   "voice": "p311",
+   "start": 74.89,
+   "end": 84.34
+  },
+  {
+   "i": 7,
+   "spk": "G",
+   "voice": "p311",
+   "start": 84.64,
+   "end": 89.66
+  },
+  {
+   "i": 8,
+   "spk": "G",
+   "voice": "p311",
+   "start": 89.96,
+   "end": 99.47
+  },
+  {
+   "i": 9,
+   "spk": "G",
+   "voice": "p311",
+   "start": 99.77,
+   "end": 108.6
+  },
+  {
+   "i": 10,
+   "spk": "G",
+   "voice": "p311",
+   "start": 108.9,
+   "end": 112.89
+  },
+  {
+   "i": 11,
+   "spk": "G",
+   "voice": "p311",
+   "start": 113.19,
+   "end": 118.95
+  },
+  {
+   "i": 12,
+   "spk": "G",
+   "voice": "p311",
+   "start": 119.25,
+   "end": 123.42
+  },
+  {
+   "i": 13,
+   "spk": "N",
+   "voice": "p225",
+   "start": 123.87,
+   "end": 128.57
+  },
+  {
+   "i": 14,
+   "wait": 30,
+   "start": 128.57,
+   "end": 158.57
+  },
+  {
+   "i": 15,
+   "spk": "N",
+   "voice": "p225",
+   "start": 158.57,
+   "end": 161.19
+  },
+  {
+   "i": 16,
+   "spk": "G",
+   "voice": "p311",
+   "start": 161.64,
+   "end": 167.21
+  },
+  {
+   "i": 17,
+   "spk": "G",
+   "voice": "p311",
+   "start": 167.51,
+   "end": 174.94
+  },
+  {
+   "i": 18,
+   "spk": "G",
+   "voice": "p311",
+   "start": 175.24,
+   "end": 183.63
+  },
+  {
+   "i": 19,
+   "spk": "G",
+   "voice": "p311",
+   "start": 183.93,
+   "end": 192.86
+  },
+  {
+   "i": 20,
+   "spk": "G",
+   "voice": "p311",
+   "start": 193.16,
+   "end": 197.62
+  },
+  {
+   "i": 21,
+   "spk": "G",
+   "voice": "p311",
+   "start": 197.92,
+   "end": 202.42
+  },
+  {
+   "i": 22,
+   "spk": "G",
+   "voice": "p311",
+   "start": 202.72,
+   "end": 211.57
+  },
+  {
+   "i": 23,
+   "spk": "G",
+   "voice": "p311",
+   "start": 211.87,
+   "end": 213.68
+  },
+  {
+   "i": 24,
+   "spk": "N",
+   "voice": "p225",
+   "start": 214.13,
+   "end": 218.26
+  },
+  {
+   "i": 25,
+   "wait": 30,
+   "start": 218.26,
+   "end": 248.26
+  }
+ ]
+}

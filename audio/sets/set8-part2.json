@@ -1,0 +1,171 @@
+{
+ "set": "t8",
+ "part": 2,
+ "file": "set8-part2.mp3",
+ "seconds": 242.7,
+ "cast": {
+  "N": {
+   "voice": "p225",
+   "role": "Narrator",
+   "script_accent": "en-GB"
+  },
+  "O": {
+   "voice": "p335",
+   "role": "Niamh (organiser)",
+   "script_accent": "en-IE"
+  }
+ },
+ "timeline": [
+  {
+   "i": 0,
+   "spk": "N",
+   "voice": "p225",
+   "start": 0.5,
+   "end": 9.45
+  },
+  {
+   "i": 1,
+   "wait": 30,
+   "start": 9.45,
+   "end": 39.45
+  },
+  {
+   "i": 2,
+   "spk": "N",
+   "voice": "p225",
+   "start": 39.45,
+   "end": 42.46
+  },
+  {
+   "i": 3,
+   "spk": "O",
+   "voice": "p335",
+   "start": 42.91,
+   "end": 52.65
+  },
+  {
+   "i": 4,
+   "spk": "O",
+   "voice": "p335",
+   "start": 52.95,
+   "end": 62.45
+  },
+  {
+   "i": 5,
+   "spk": "O",
+   "voice": "p335",
+   "start": 62.75,
+   "end": 83.03
+  },
+  {
+   "i": 6,
+   "spk": "O",
+   "voice": "p335",
+   "start": 83.33,
+   "end": 104.08
+  },
+  {
+   "i": 7,
+   "spk": "O",
+   "voice": "p335",
+   "start": 104.38,
+   "end": 113.06
+  },
+  {
+   "i": 8,
+   "spk": "O",
+   "voice": "p335",
+   "start": 113.36,
+   "end": 120.47
+  },
+  {
+   "i": 9,
+   "spk": "N",
+   "voice": "p225",
+   "start": 120.92,
+   "end": 125.53
+  },
+  {
+   "i": 10,
+   "wait": 30,
+   "start": 125.53,
+   "end": 155.53
+  },
+  {
+   "i": 11,
+   "spk": "N",
+   "voice": "p225",
+   "start": 155.53,
+   "end": 158.08
+  },
+  {
+   "i": 12,
+   "spk": "O",
+   "voice": "p335",
+   "start": 158.53,
+   "end": 161.34
+  },
+  {
+   "i": 13,
+   "spk": "O",
+   "voice": "p335",
+   "start": 161.64,
+   "end": 169.4
+  },
+  {
+   "i": 14,
+   "spk": "O",
+   "voice": "p335",
+   "start": 169.7,
+   "end": 173.83
+  },
+  {
+   "i": 15,
+   "spk": "O",
+   "voice": "p335",
+   "start": 174.13,
+   "end": 180.69
+  },
+  {
+   "i": 16,
+   "spk": "O",
+   "voice": "p335",
+   "start": 180.99,
+   "end": 187.12
+  },
+  {
+   "i": 17,
+   "spk": "O",
+   "voice": "p335",
+   "start": 187.42,
+   "end": 192.9
+  },
+  {
+   "i": 18,
+   "spk": "O",
+   "voice": "p335",
+   "start": 193.2,
+   "end": 198.57
+  },
+  {
+   "i": 19,
+   "spk": "O",
+   "voice": "p335",
+   "start": 198.87,
+   "end": 207.44
+  },
+  {
+   "i": 20,
+   "spk": "N",
+   "voice": "p225",
+   "start": 207.89,
+   "end": 211.74
+  },
+  {
+   "i": 21,
+   "wait": 30,
+   "start": 211.74,
+   "end": 241.74
+  }
+ ]
+}

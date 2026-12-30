@@ -1,0 +1,206 @@
+{
+ "set": "t3",
+ "part": 2,
+ "file": "set3-part2.mp3",
+ "seconds": 282.6,
+ "cast": {
+  "N": {
+   "voice": "p225",
+   "role": "Narrator",
+   "script_accent": "en-GB"
+  },
+  "V": {
+   "voice": "p335",
+   "role": "Joanne (volunteer coordinator)",
+   "script_accent": "en-US"
+  }
+ },
+ "timeline": [
+  {
+   "i": 0,
+   "spk": "N",
+   "voice": "p225",
+   "start": 0.5,
+   "end": 10.39
+  },
+  {
+   "i": 1,
+   "wait": 30,
+   "start": 10.39,
+   "end": 40.39
+  },
+  {
+   "i": 2,
+   "spk": "N",
+   "voice": "p225",
+   "start": 40.39,
+   "end": 43.06
+  },
+  {
+   "i": 3,
+   "spk": "V",
+   "voice": "p335",
+   "start": 43.51,
+   "end": 50.27
+  },
+  {
+   "i": 4,
+   "spk": "V",
+   "voice": "p335",
+   "start": 50.57,
+   "end": 61.09
+  },
+  {
+   "i": 5,
+   "spk": "V",
+   "voice": "p335",
+   "start": 61.39,
+   "end": 77.29
+  },
+  {
+   "i": 6,
+   "spk": "V",
+   "voice": "p335",
+   "start": 77.59,
+   "end": 82.07
+  },
+  {
+   "i": 7,
+   "spk": "V",
+   "voice": "p335",
+   "start": 82.37,
+   "end": 99.06
+  },
+  {
+   "i": 8,
+   "spk": "V",
+   "voice": "p335",
+   "start": 99.36,
+   "end": 113.14
+  },
+  {
+   "i": 9,
+   "spk": "V",
+   "voice": "p335",
+   "start": 113.44,
+   "end": 118.53
+  },
+  {
+   "i": 10,
+   "spk": "V",
+   "voice": "p335",
+   "start": 118.83,
+   "end": 131.19
+  },
+  {
+   "i": 11,
+   "spk": "V",
+   "voice": "p335",
+   "start": 131.49,
+   "end": 136.33
+  },
+  {
+   "i": 12,
+   "spk": "V",
+   "voice": "p335",
+   "start": 136.63,
+   "end": 147.06
+  },
+  {
+   "i": 13,
+   "spk": "N",
+   "voice": "p225",
+   "start": 147.51,
+   "end": 152.62
+  },
+  {
+   "i": 14,
+   "wait": 30,
+   "start": 152.62,
+   "end": 182.62
+  },
+  {
+   "i": 15,
+   "spk": "N",
+   "voice": "p225",
+   "start": 182.62,
+   "end": 185.48
+  },
+  {
+   "i": 16,
+   "spk": "V",
+   "voice": "p335",
+   "start": 185.93,
+   "end": 189.25
+  },
+  {
+   "i": 17,
+   "spk": "V",
+   "voice": "p335",
+   "start": 189.55,
+   "end": 195.94
+  },
+  {
+   "i": 18,
+   "spk": "V",
+   "voice": "p335",
+   "start": 196.24,
+   "end": 203.64
+  },
+  {
+   "i": 19,
+   "spk": "V",
+   "voice": "p335",
+   "start": 203.94,
+   "end": 210.4
+  },
+  {
+   "i": 20,
+   "spk": "V",
+   "voice": "p335",
+   "start": 210.7,
+   "end": 219.6
+  },
+  {
+   "i": 21,
+   "spk": "V",
+   "voice": "p335",
+   "start": 219.9,
+   "end": 229.12
+  },
+  {
+   "i": 22,
+   "spk": "V",
+   "voice": "p335",
+   "start": 229.42,
+   "end": 237.62
+  },
+  {
+   "i": 23,
+   "spk": "V",
+   "voice": "p335",
+   "start": 237.92,
+   "end": 245.01
+  },
+  {
+   "i": 24,
+   "spk": "V",
+   "voice": "p335",
+   "start": 245.31,
+   "end": 247.16
+  },
+  {
+   "i": 25,
+   "spk": "N",
+   "voice": "p225",
+   "start": 247.61,
+   "end": 251.56
+  },
+  {
+   "i": 26,
+   "wait": 30,
+   "start": 251.56,
+   "end": 281.56
+  }
+ ]
+}
